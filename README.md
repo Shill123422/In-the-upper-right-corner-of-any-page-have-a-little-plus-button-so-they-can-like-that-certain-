@@ -1,0 +1,2 @@
+# In-the-upper-right-corner-of-any-page-have-a-little-plus-button-so-they-can-like-that-certain-
+It's a app I developed using ai to help with making it. So the app lets you choose a tattoo idea to you the place we are connected to. And try on your tattoo for a small fee. You will have 30ays to go ahead and do the tattoo, if not we can wash the ink off but the special hazardous free environmental friendly sullivant  there's so much more to it 
